@@ -1,35 +1,43 @@
-<a href="https://www.linkedin.com/in/ryarturogi/" target="new">
-     <img width="3812" height="1570" alt="image" src="https://github.com/user-attachments/assets/cfb9c570-fb1e-4368-b76c-f60a8a634e75" />
+<a href="https://ryarturogi.github.io">
+  <img src="images/cover.webp" width="100%" alt="An R in the corner of Ricardo Guillen's site opens into eight pieces of colored glass, one per project, and the view flies through one of them into its case study" />
 </a>
 
-# 👋 Hey there!
+# Ricardo Guillen
 
-<div align="left">
-     <a href="https://app.daily.dev/ryarturogi"><img src="https://api.daily.dev/devcards/v2/8ac994e0955149439b7c292c99e87e9a.png?type=default&r=ywe" align="right" width="356" alt="Ricardo Guillen's Dev Card"/></a>
-</div>
+**Web Platform Engineer at [CarbonWeb](https://www.carbonweb.co)**, working from Santo Domingo on edge infrastructure, design systems and AI workflows.
 
-⚡️ Results-driven Frontend Engineer with expertise in designing and engineering web applications. Skilled at mentoring junior developers, leading the frontend of innovative projects, and delivering customer-centric solutions. Experienced in collaborating with global teams, driving success for both multinational corporations and startups, with a focus on continuous improvement and scalability.
+I started with WordPress in 2013 and moved into Vue, React and design systems. Now I build the platform the pages run on, with the same care for speed and precise interfaces.
 
-- 🔭 I’m currently looking to work remotely
-- 👯 I’m looking to collaborate on ReactJs/NextJs/Typescript Projects.
-- 🌱 I’m currently learning Typescript, Algorithms & Design Patterns
-- 💬 Ask me about outdoor adventures, I know few secret places...
-- 📫 How to reach me: r.arturogi@gmail.com
-- 😄 Nicknames: Ry, Richard, Richie, Viejito, Arturo, Ragi
-- ⚡ Fun fact: React.js & Typescript are like coffee in the morning, boost me up!
+**[Open my site](https://ryarturogi.github.io)** · [En español](https://ryarturogi.github.io/es/) · [CV](https://ryarturogi.github.io/cv/ricardo-guillen-cv-en.pdf) · [LinkedIn](https://www.linkedin.com/in/ryarturogi/) · [X](https://x.com/ryarturogi) · [r.arturogi@gmail.com](mailto:r.arturogi@gmail.com)
 
-<div align="left">
-  <a href="https://twitter.com/ryarturogi">
-    <img alt="Twitter URL" src="https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Ftwitter.com%2FRyArturoGI">    
-  </a>
-  
-  <a href="https://gitlab.com/ricardo.guillen">
-    <img
-      src="https://img.shields.io/static/v1?logo=gitlab&style=flat-square&color=fca326&label=Gitlab&message=%E2%98%86"
-      alt="Gitlab"
-    />
-  </a>
-  
-### 📊 Stats
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ryarturogi&theme=tokyonight-duo&hide_border=true&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
-</div>
+## Eight projects, eight pieces of the R
+
+Each one has a case study with demos you can operate.
+
+<table>
+  <tr><th align="left">Project</th><th align="left">What I did</th></tr>
+  <tr><td nowrap width="168"><img src="images/arm.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#carbonweb"><b>CarbonWeb</b></a></td><td>The platform, infrastructure and design foundations behind CarbonWeb and CarbonApps</td></tr>
+  <tr><td nowrap width="168"><img src="images/crown.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#moonrate"><b>Moonrate</b></a></td><td>The whole interface of an AI travel agent, in a core team of three</td></tr>
+  <tr><td nowrap width="168"><img src="images/bend.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#pcrecruiter"><b>PCRecruiter</b></a></td><td>Its design system and Storybook, and one component that serves two versions of the product</td></tr>
+  <tr><td nowrap width="168"><img src="images/cap.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#credicomer"><b>Credicomer</b></a></td><td>Led the frontend of its online banking with three junior developers</td></tr>
+  <tr><td nowrap width="168"><img src="images/stem.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#alayacare"><b>AlayaCare</b></a></td><td>The component architecture of a healthcare chat, and the tool that designs its conversations</td></tr>
+  <tr><td nowrap width="168"><img src="images/base.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#mercandu"><b>Mercandú</b></a></td><td>Local seller management and the Mercandú Pay gateway</td></tr>
+  <tr><td nowrap width="168"><img src="images/leg.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#contrata"><b>Contrata.com</b></a></td><td>From WordPress to Nuxt, a landing page builder, inquiries and plan payments</td></tr>
+  <tr><td nowrap width="168"><img src="images/foot.svg" width="24" height="35" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#doble"><b>Doble Group</b></a></td><td>The website, a landing page system for SEO, and email templates</td></tr>
+</table>
+
+## What I write
+
+I publish **Front-End Engineer Thoughts**, a newsletter about frontend, AI tools and how teams hire. The latest three:
+
+- [Is the Claude Cert Worth Your $125?](https://ryarturogi.github.io/writing/claude-cert/)
+- [AI Spaghetti Infrastructure](https://ryarturogi.github.io/writing/ai-spaghetti/)
+- [The Death of the Whiteboard: Why We Need a “Technical-Cognitive” Interview](https://ryarturogi.github.io/writing/whiteboard/)
+
+[All ten editions](https://ryarturogi.github.io/writing/)
+
+## Away from the keyboard
+
+- Ask me about outdoor adventures. I know a few secret places in the Dominican Republic.
+- People call me Ry, Richard, Richie, Viejito, Arturo or Ragi.
+- React and TypeScript are my morning coffee.
