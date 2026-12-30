@@ -1,5 +1,5 @@
 <a href="https://ryarturogi.github.io">
-  <img src="images/cover.webp" width="100%" alt="The letters R and G in the corner of Ricardo Guillen's site open into thirteen pieces of colored glass, one per case study, and the view flies through one of them into its case study" />
+  <img src="images/cover.webp" width="100%" alt="The letters R and G in the corner of Ricardo Guillen's site open into fourteen pieces of colored glass, one per case study, and the view flies through one of them into its case study" />
 </a>
 
 # Ricardo Guillen
@@ -28,11 +28,12 @@ What I built at my jobs, for eight companies. Together they make the R. Each one
 
 ## Projects
 
-What I built alone: four projects of my own and one for a client. Together they make the G.
+What I built alone: five projects of my own and one for a client. Together they make the G.
 
 <table>
   <tr><th align="left">Project</th><th align="left">What I did</th></tr>
   <tr><td nowrap width="190"><img src="images/hook.svg" width="42" height="28" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#flightlog"><b>Flight Log</b></a></td><td>A flight school system, for a client: one entry moves the money, the pay and the engine hours</td></tr>
+  <tr><td nowrap width="190"><img src="images/crest.svg" width="42" height="28" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#picoduarte"><b>Pico Duarte Trek</b></a></td><td>A site to plan the climb to the highest mountain in the Caribbean, with the real mountain in 3D</td></tr>
   <tr><td nowrap width="190"><img src="images/side.svg" width="42" height="28" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#oconuco"><b>Oconuco</b></a></td><td>The platform of an ecotourism farm, where an AI assistant takes the whole reservation</td></tr>
   <tr><td nowrap width="190"><img src="images/back.svg" width="42" height="28" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#moodoo"><b>Moodoo</b></a></td><td>Playlists from a mood, on five music services behind one interface</td></tr>
   <tr><td nowrap width="190"><img src="images/bowl.svg" width="42" height="28" align="center" alt="" />&nbsp;&nbsp;<a href="https://ryarturogi.github.io/#libraries"><b>ts-utilities</b></a></td><td>Three TypeScript libraries for text, lists and objects, published on npm</td></tr>
